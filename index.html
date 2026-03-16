@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urinary System - Anatomy of Kidneys, Ureters, Bladder & Urethra</title>
+    
+    <!-- Google Fonts: Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        darkbg: '#0f141e',
+                        darkerbg: '#080b12',
+                        accent: '#4fd1c5',
+                        accentHover: '#38b2ac',
+                        textPrimary: '#e2e8f0',
+                        textSecondary: '#cbd5e1',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: linear-gradient(to bottom, #0f141e, #080b12);
+            color: #e2e8f0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Scroll Progress Bar */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #38b2ac, #4fd1c5, #81e6d9);
+            width: 0%;
+            z-index: 100;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Text Pop/Fade-in Animation */
+        .reveal-text {
+            opacity: 0;
+            transform: translateY(30px) scale(0.98);
+            transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .reveal-text.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Base Typography Rules */
+        .lecture-text p {
+            font-size: 26px;
+            line-height: 1.85;
+            margin-bottom: 2rem;
+            letter-spacing: 0.2px;
+        }
+
+        .lecture-text h2 {
+            font-size: 34px;
+            font-weight: 700;
+            color: #81e6d9;
+            margin-top: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.4;
+        }
+        
+        .lecture-text h3 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #4fd1c5;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .lecture-text strong {
+            color: #81e6d9;
+        }
+
+        /* VIP Button Animation */
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 15px rgba(79, 209, 197, 0.4);
+                transform: scale(1);
+            }
+            50% {
+                box-shadow: 0 0 30px rgba(79, 209, 197, 0.8);
+                transform: scale(1.05);
+            }
+        }
+
+        .vip-btn {
+            animation: pulse-glow 2s infinite;
+        }
+    </style>
+</head>
+<body class="antialiased font-serif min-h-screen relative selection:bg-accent selection:text-darkbg">
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Header / Logo Area -->
+    <header class="w-full pt-16 pb-8 flex justify-center items-center px-4">
+        <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" class="w-full max-w-[400px] object-contain drop-shadow-2xl opacity-90">
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-6 sm:px-8 pb-32 lecture-text">
+
+        <!-- Introduction -->
+        <div class="reveal-text">
+            <p>👋 Welcome to this lecture! Right now, we shall look into a truly fascinating topic: the <strong>Urinary System</strong>, and specifically, the wonderful anatomy of the kidneys! 🤓</p>
+            <p>If you have ever wondered how your body cleans itself from the inside, you are in the perfect place. Think of your kidneys as the most advanced, super-smart water filters in the world. They constantly clean your blood, making sure you stay healthy and balanced. Let's explore exactly how they are built and how they develop!</p>
+        </div>
+
+        <!-- Section 1 -->
+        <div class="reveal-text">
+            <h2>🌱 Developmental Anatomy of the Kidneys</h2>
+            <p>Okay, let’s start at the very beginning—how do we even get our kidneys? Understanding how the urinary tract develops is super helpful! Why? Because it helps us understand how things can sometimes go a little off-track while a baby (foetus) is growing inside its mother's tummy, and it also explains why young babies have a hard time handling lots of fluids. 💧</p>
+            
+            <p>Imagine building a masterpiece. You wouldn't just build it once; you'd probably make a few rough drafts first. Well, the human body does exactly that! The urinary system develops from a special layer of cells called the <strong>intermediate mesoderm</strong>, which sits on either side of the baby's back body wall. From this layer, the body builds <strong>three successive structures</strong> (think of them as three different drafts or versions of filtering units), each one more advanced than the last. That's right—the kidney changes three whole times before the final version is completed! 🏗️</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Let's look at the three stages:</p>
+            <p><strong>1️⃣ The First Version:</strong> The very first kidneys are just temporary. They are called <em>segmental nephrotomes</em>, located near the head region (cranial region). They don't actually function as filters and quickly disappear (regress) around the fourth week, specifically on days 24 to 25. Byebye, draft one!</p>
+            
+            <p><strong>2️⃣ The Second Version:</strong> After the first ones vanish, a new, elongated pair called the <strong>mesonephros</strong> appears in the chest and lower back areas (thoracic and lumbar regions) next to the spine. Unlike the first ones, these actually work! They have complete filtering units (nephrons) and drain waste downwards through tubes called <strong>Wolffian ducts</strong> into a collection area called the urogenital sinus. ⚙️</p>
+            
+            <p><strong>3️⃣ The Final Masterpiece:</strong> By week five, little sprouts called <strong>ureteric buds</strong> grow out of the Wolffian ducts. These tiny buds are super important because they develop into the definitive, permanent kidneys that will serve the child for their entire life! 🌟</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Now that we understand this, let’s talk about the tubes and the bladder. The bladder expands from the top part of that collection area we mentioned earlier (the urogenital sinus). The bottom part of it becomes the <strong>urethra</strong> (the tube that lets urine exit the body) in both boys and girls. The tubes from the kidneys (ureters) then attach themselves to the bladder wall. Sometimes, this connection isn't perfectly neat, which can result in multiple tubes forming or joining the bladder in effectively. 🧩</p>
+            
+            <p>At week six, something amazing happens. Special germ cells travelling from the yolk sac cause the second-stage kidneys (mesonephros) to change into specific reproductive cells: Sertoli cells in boys and follicle cells in girls. At the same time, a new tube called the <strong>Müllerian duct</strong> develops right next to the original tube.</p>
+            
+            <p>Also in week six, if the baby has a Y chromosome (meaning it's a boy), a whole chain reaction starts, forming male external body parts. Whether it's a boy or a girl, the kidneys now start "climbing" up the body to settle in their final spot in the lower back (lumbar site). Interestingly, the right kidney sits a little bit lower than the left one. Why? Because the heavy, bulky liver takes up a lot of space on the right side! 🪜</p>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="reveal-text">
+            <h2>🍼 The Kidney and Urine Production at Birth</h2>
+            <p>At this point, it’s important to consider what happens before and right after the baby is born. By the tenth week of pregnancy, the baby's kidney is already working and making urine! 🚽</p>
+            
+            <p>But wait, inside the mother's womb, the baby doesn't need to pee to get rid of waste. The mother's placenta acts like a giant, super-efficient filter that handles all the waste and water balance for the baby. So, why does the baby make urine? It makes urine to add to the <strong>amniotic fluid</strong>! 🌊</p>
+            
+            <p>Amniotic fluid is the clear, slightly yellow water that surrounds the baby. It is absolutely vital for the baby's growth. It's like a magical soup filled with proteins, sugars (carbohydrates), fats (lipids), urea, and salts (electrolytes). The volume increases to about 800 ml by the thirty-fourth week. The baby constantly circulates this fluid by swallowing it, "inhaling" it into their growing lungs, and then replacing it by "exhaling" and peeing! 🔄</p>
+            
+            <p>This fluid acts like a soft waterbed, protecting the baby from being squished, keeping the temperature perfectly warm, letting the baby float and kick to build strong muscles and bones, and allowing the gut and lungs to mature properly. 🛡️</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Okay, let’s now move on to what happens right after birth. When a baby (neonate) is first born, their kidneys are still a bit immature. This makes babies very sensitive to losing too much water (like if they breathe too fast) or gaining too much fluid. ⚖️</p>
+            
+            <p>A newborn’s kidneys weigh about 23 grams—tiny! But guess what? They already have their full set of millions of little filtering units (nephrons). This 23-gram weight will double in just six months, and treble (triple) by the end of their first year! By the time they reach puberty, their kidneys will be ten times heavier than at birth. 📈</p>
+            
+            <p>Here is a fun fact: a kidney grows based on how hard it works. If someone has to have one kidney removed, the remaining kidney will actually double in size to do the work of both! 💪</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Right at birth, the baby gets cut off from the mother's placenta. Blood suddenly rushes into the baby's own kidneys. At first, there is high resistance in the kidney's blood vessels, making the blood flow and filtering a bit slow. But once the baby starts drinking milk, the kidneys wake up fully! In fact, 95% of babies will pee within their first 24 hours. 🍼</p>
+            
+            <p>At first, a newborn will pass about 20–35 ml of urine four times a day because they aren't drinking much while the mother's milk is just starting. But soon, by day ten, they will be peeing 100–200 ml up to ten times a day! 🚼</p>
+            
+            <p>Because babies are growing so incredibly fast, their bodies use up almost all the protein they get to build muscles and tissues, rather than breaking it down into waste (urea). So, their early urine doesn't have much urea in it. Because of this massive growth phase, growth is sometimes playfully called the <strong>'third kidney'</strong>! 🌱</p>
+            
+            <p>Also, in those first few days, the urea the baby does make is packed into the inner part of the kidney (the medulla) to create a "salt trap" (concentration gradient). This helps a special part of the kidney called the <em>Loop of Henle</em> do its job of balancing water and sodium in the blood. As the weeks pass, the kidney's blood vessels relax, and the filters (glomeruli) get better and better at their job. The tiny cups inside the filters start out made of block-like cells (cuboid epithelium) but are eventually replaced by flat, thin cells (pavement epithelium) so they can work perfectly by the end of year one! 🛠️</p>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="reveal-text">
+            <h2>🔬 The Gross Anatomy of the Kidneys</h2>
+            <p>Let’s now dive into what the adult kidneys look like and what they actually do. We call this the "Gross Anatomy"—not because it's yucky, but because "gross" means looking at the large, visible parts of an organ without a microscope! 👁️</p>
+            
+            <p>The kidneys have two main jobs. First, they excrete (get rid of) the waste products from the food and energy our bodies use, and they get rid of excess water. In simple words: they regulate our body's fluid and electrolyte (salt) balance. ⚖️</p>
+            
+            <p>Second, they are a hormone factory! They have <strong>endocrine functions</strong>. They produce and release:
+                <br>🩸 <strong>Erythropoietin:</strong> A hormone that tells your bones to make more red blood cells.
+                <br>💓 <strong>Renin:</strong> A hormone that helps control your blood pressure.
+                <br>🦴 <strong>1,25-dihydroxycholecalciferol:</strong> (Wow, what a big word! This is just the active form of Vitamin D) which helps control how your body uses calcium for strong bones!
+            </p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Next, we’ll look at their location. You have two kidneys, and they are reddish-brown and shaped exactly like kidney beans. They sit high up in the back of your tummy area. We say they lie <strong>retroperitoneally</strong> on the posterior abdominal wall. That’s a big medical phrase that simply means they sit <em>behind</em> the sac that holds your intestines, resting comfortably on your deep back muscles. 🛋️</p>
+            
+            <p>They are mostly tucked up safely under your bottom ribs. If we look at the spine for directions, they stretch from the 12th thoracic vertebra (T12) down to the 3rd lumbar vertebra (L3). The "doorway" of the kidney, called the <strong>hilum</strong>, sits right around the level of the L1 vertebra, about 5 cm away from the center of your spine. 🚪</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>How big are they? A normal adult kidney is about the size of a computer mouse! It measures roughly 10 to 12 cm long, 5 to 6 cm wide, and 2.5 to 3 cm thick. They are quite light, too! The average weight in a grown man is about 150 grams, and in a grown woman, it's about 135 grams. ⚖️</p>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="reveal-text">
+            <h2>🗺️ External Topography and Relations</h2>
+            <p>Now that we understand their size, let’s map out their borders! Each kidney has:
+                <br>📏 2 borders (an inner medial one and an outer lateral one)
+                <br>🖐️ 2 surfaces (a front/anterior and a back/posterior)
+                <br>🧭 2 poles (a top/superior and a bottom/inferior)
+            </p>
+            
+            <p>As we mentioned earlier, the top pole of the right kidney usually sits slightly lower (about 2.5 cm) than the left kidney. This is all because the massive right lobe of your liver sits right on top of it, pushing it down a bit! 🏋️‍♂️</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Okay, let’s now move on to the "Relations". In anatomy, "relations" just means "who are the kidney's neighbors?" Let's see what structures touch the front and back of the kidneys.</p>
+            
+            <h3>🔙 Posterior Relations (The Back Neighbors)</h3>
+            <p>Behind both the right and left kidneys, we find very similar neighbors. Resting right against their backs are: your breathing muscle (the diaphragm), strong back and hip muscles (psoas major, quadratus lumborum, and the tendon of the transversus abdominis). They also lean against the 12th rib, the bony side-bump of the L1 spine bone, and some blood vessels and nerves (subcostal vessels, iliohypogastric, and ilioinguinal nerves). The only tiny difference is that the left kidney sits a bit higher, so it also touches the 11th rib! 🦴</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🔜 Anterior Relations (The Front Neighbors)</h3>
+            <p>Because the body is not perfectly symmetrical on the inside, the left and right kidneys have very different neighbors sitting in front of them!</p>
+            
+            <p><strong>On the Right Kidney's front porch, we have:</strong>
+                <br>• The right suprarenal (adrenal) gland sitting on top.
+                <br>• The liver (there's a small space between them called the hepatorenal recess).
+                <br>• The descending part of the small intestine (duodenum).
+                <br>• The right bend of the large intestine (right colic flexure).
+                <br>• The beginning parts of the small intestine (jejunum).
+            </p>
+
+            <p><strong>On the Left Kidney's front porch, we have:</strong>
+                <br>• The left suprarenal (adrenal) gland on top.
+                <br>• The stomach.
+                <br>• The spleen (your body's blood filter).
+                <br>• The body and tail of the pancreas.
+                <br>• The left bend of the large intestine (left colic flexure) and the start of the descending colon.
+                <br>• The beginning parts of the small intestine (jejunum).
+            </p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="reveal-text">
+            <h2>🚪 The Renal Hilum, Pelvis, and Supply Lines</h2>
+            <p>Let’s now dive into the inner workings. Remember that "doorway" I mentioned? It’s called the <strong>Renal Hilum</strong>. This is a deep vertical opening on the inner (medial) side of each kidney. It’s exactly where the blood vessels, lymph tubes, nerves, and the ureter (the tube carrying pee) all enter and exit the kidney. 🚦</p>
+            
+            <p>Once inside, this doorway opens up into a large space called the renal sinus. Protective fat (perinephric fat) follows these tubes inside to keep everything nicely cushioned. Inside this area sits the <strong>Renal Pelvis</strong>. Don't confuse this with your hip bones! The renal pelvis is simply the funnel-shaped top part of the ureter. It collects the pee before sending it down to the bladder. Normally, it is the structure furthest to the back inside the hilum. And it's tiny! It holds less than 5 mL of liquid at a time. 💧</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>Next, we’ll look at the plumbing and wiring of the kidneys:</p>
+            
+            <p>❤️ <strong>Arterial supply (Blood in):</strong> The kidneys get their blood from big pipes called the renal arteries, which branch off directly from the body's main blood vessel (the abdominal aorta) at the level of the L2 spine bone. Because the kidneys are filters, they need a LOT of blood! Once the artery reaches the hilum, it splits into five <em>segmental arteries</em>. These split again into <em>lobar</em>, then <em>interlobar</em>, <em>arcuate</em>, and finally tiny <em>cortical radial</em> branches. These tiny branches create the "in-flow" tubes (afferent arterioles) that go into the filters (glomeruli) and then come out as "out-flow" tubes (efferent arterioles). The pressure difference between going in and coming out forces water and waste to squeeze through the filter, making an "ultrafiltrate" which travels through the nephron to become urine! 🚰</p>
+            
+            <p>💙 <strong>Venous Drainage (Blood out):</strong> Clean blood leaves the kidneys through the right and left renal veins, which pour directly into the body's main returning vein, the Inferior Vena Cava (IVC). 🌊</p>
+            
+            <p>🟢 <strong>Lymphatic Drainage:</strong> The waste fluids in the tissue drain to the para-aortic lymph nodes. 🛡️</p>
+            
+            <p>⚡ <strong>Innervation (Nervous system):</strong> The kidney is plugged into the brain via the renal plexus. It has "fight or flight" wires (sympathetic) from the splanchnic nerves and "rest and digest" wires (parasympathetic) from the vagus nerve. 🧠</p>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="reveal-text">
+            <h2>🏗️ The General Structure of the Kidneys</h2>
+            <p>At this point, it’s important to consider what the kidney looks like if we were to slice it open like an apple. 🍎</p>
+            
+            <p>Each kidney has a tough outer skin called the <strong>renal capsule</strong>. Just beneath this skin is the outer layer of the kidney, called the <strong>renal cortex</strong>. It's a pale, continuous band of tissue that wraps completely around the inside. 🌍</p>
+            
+            <p>Inside the cortex is the inner zone, called the <strong>renal medulla</strong>. But the outer cortex doesn't just stay on the outside; it sends little columns of tissue (called the <em>renal columns of Bertin</em>) dipping deep down into the middle. These columns separate the inner medulla into distinct, triangular-shaped chunks of striped tissue called <strong>renal pyramids</strong>. 🔺</p>
+            
+            <p>Imagine these pyramids. The flat base of the pyramid faces outward toward the cortex, while the pointy tip (the apex) points inward toward the center space (renal sinus). That pointy tip is called the <strong>renal papilla</strong>. 🏔️</p>
+            
+            <p>As the pyramid filters make urine, it drips out of the pointy papilla. Wrapped around the papilla is a tiny cup called a <strong>minor calyx</strong> that catches the urine. This is the very first part of the tube system! Several of these small cups join together to form a larger cup called a <strong>major calyx</strong>. Finally, two or three of these major calices merge to form the <strong>renal pelvis</strong> (that funnel we talked about), which squishes down into the ureter to take the urine to the bladder! 🚽</p>
+        </div>
+
+        <!-- Ureters & Urinary Bladder -->
+
+        <div class="reveal-text">
+            <h2>🛣️ Anatomy of the Ureter</h2>
+            <p>Okay, let’s now move on to the actual tubes that carry the urine away from the kidneys! We call these tubes the <strong>Ureters</strong>. Let's look at their Gross Anatomy (the big picture). 🔍</p>
+            
+            <p>Each ureter is a long tube that gently travels downwards (descends) and slightly inwards (medially), passing right in front of a large back muscle called the <em>psoas major</em>. It keeps traveling down until it enters the bowl-shaped area of your hips called the pelvic cavity. Here, it makes a little curve to the outside (laterally), and then curves back inward (medially) to finally open up into the bottom base of the urinary bladder! Think of it like a gentle water slide for the urine. 🛝</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🏘️ Relations (The Ureter's Neighbors)</h3>
+            <p>Just like we did for the kidneys, let's see what structures live next to the ureters as they travel down.</p>
+            
+            <p><strong>1️⃣ Abdominal Ureter (The part in your belly):</strong><br>
+            In the belly area, both the left and right ureters travel in front of (anterior to) the psoas major muscle, the tips of the lumbar spine bones, a nerve called the genitofemoral nerve, and behind (posterior to) the blood vessels that go to the reproductive organs (gonadal vessels). </p>
+            
+            <p>But they have some different neighbors, too! <br>
+            🔹 <strong>The Right Ureter</strong> travels on the outside (lateral) of the big Inferior Vena Cava vein, and behind the descending part of the small intestine (duodenum), right colic and ileocolic blood vessels, the lower part of the intestine's anchor (mesentery), and the end of the small intestine (terminal ileum). <br>
+            🔹 <strong>The Left Ureter</strong> travels behind the left colic blood vessels, loops of the jejunum (small intestine), the curvy sigmoid colon and its anchor (mesentery), inside (medial) to the big aorta artery, and outside (lateral) to the inferior mesenteric vessels. <br>
+            Finally, when they reach the edge of the pelvis (the pelvic brim), both ureters pass right in front of where the common iliac artery splits into two, crossing near the sacroiliac joint in the pelvis! 🚦</p>
+        </div>
+
+        <div class="reveal-text">
+            <p><strong>2️⃣ Pelvic Ureter (The part inside your hips):</strong><br>
+            Once inside the pelvis, both ureters travel in front of the side wall of the lesser pelvis, the internal iliac artery (IIA), and the start of the IIA's front branches. They also run in front and to the middle of the umbilical artery, inferior vesical artery, and middle rectal artery.</p>
+            
+            <p>Because boys and girls are different inside, the ureter meets different neighbors here! <br>
+            👦 <strong>In Males:</strong> The ureter travels below (inferior to) the tube that carries sperm (vas deferens) and in front of/above (anterosuperior to) the seminal vesicle. <br>
+            👧 <strong>In Females:</strong> The ureter travels behind (posterior to) the ovary, behind and below (posteroinferior), and later to the side (lateral) of the uterine artery, the side of the uterus, and finally in front of the vagina. Wow, what a journey! 🗺️</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🩸 Vasculature of the Ureters (Blood Supply)</h3>
+            <p>Because the ureter is such a long tube, it would be too hard for one single blood vessel to feed the whole thing. So, it gets its blood from different vessels along the way, like a relay team! 🏃‍♂️💨</p>
+            
+            <p><strong>Arterial Supply:</strong> As the ureters pass towards the bladder, they receive small arterial branches from nearby vessels. These include branches from the renal arteries at the top, the main abdominal aorta, the testicular or ovarian arteries, the common iliac arteries, and finally the internal iliac arteries (specifically the superior vesical and uterine arteries) at the bottom. In every case, when these little arteries reach the ureter, they split into "up" and "down" branches (ascending and descending) that join hands together. This joining of vessels is called a <em>longitudinal anastomosis</em>! 🤝</p>
+        </div>
+
+        <div class="reveal-text">
+            <p><strong>Venous Drainage:</strong> The used blood in the upper belly part of the ureter drains into the renal and gonadal (testicular/ovarian) veins. The lower part in the pelvis drains into the internal iliac veins. 🌊</p>
+            
+            <p><strong>Lymphatic Drainage:</strong> Just like the blood supply, the lymph fluid (the body's waste fluid) drains in sections. The top part drains to the lumbar nodes; the middle part drains to the lymph nodes near the common iliac vessels; and the bottom part drains to the lymph nodes near the external and internal iliac vessels. 🛡️</p>
+            
+            <p><strong>Innervation:</strong> The nerves telling the ureters to squeeze the pee down are automatic (autonomic). They get "fight or flight" (sympathetic) signals from the T10 to L1 sections of the spinal cord, and "rest and digest" (parasympathetic) signals from the pelvic splanchnic nerves (S2 – S4). ⚡</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🔬 Histology of the Ureters</h3>
+            <p>If we look closely at the ureter tube under a microscope, we see it is made of three distinct layers:<br>
+            1️⃣ An outer protective coat called the <strong>external adventitia</strong>.<br>
+            2️⃣ A middle <strong>smooth muscle layer</strong> to squeeze the urine down.<br>
+            3️⃣ An inner <strong>mucosal layer</strong> that touches the urine. This inner layer is made of a special stretchy skin called <em>urothelium (transitional epithelium)</em> resting on a soft bed of connective tissue (lamina propria). Interestingly, it does not have a specific muscle layer called muscularis mucosae. Also, the bundles of muscle in the middle layer are so mixed up that you can't clearly tell the difference between the circular and lengthwise (longitudinal) muscle layers! 🧬</p>
+        </div>
+
+        <div class="reveal-text">
+            <h2>🎈 Gross Anatomy of the Urinary Bladder</h2>
+            <p>Next, we’ll look at the ultimate storage tank: the Urinary Bladder! Let's explore its gross anatomy. 🔍</p>
+            
+            <p>The urinary bladder is a hollow viscus (which is just a fancy word for a hollow internal organ) with a very strong, muscular wall. Its most famous feature is its <em>distensibility</em>, meaning it can stretch like a balloon! Its main job is to act as a temporary reservoir (storage tank) for urine. 💦</p>
+            
+            <p>The bladder is quite the shapeshifter. It changes its size, shape, position, and its neighbors depending on how much urine is inside it, and depending on what the organs around it are doing. When it is completely empty, the adult urinary bladder hides safely entirely within the lesser pelvis, right behind your front pubic bones. But as it distends (fills up), it expands forward and upward (anterosuperiorly) into the belly cavity. When it is super full, it can even stretch all the way up to the level of your belly button (umbilicus)! ⬆️</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>At this point, it’s important to consider how this is different for babies! In infants and young children, the urinary bladder actually lives up in the abdomen even when it is completely empty. The bladder usually enters the wider (greater) pelvis by the time a child is 6 years old, and finally drops down into the deep (lesser) pelvis after puberty! 👶</p>
+            
+            <p>When the bladder is empty, it looks a bit like a pyramid. It has several distinct parts: an apex (the tip), a base, two bottom-side surfaces (inferolateral surfaces), a top (superior) surface, and a neck at the very bottom. Let's break these down!</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>🔺 <strong>The Apex:</strong> This is the front tip of the pyramid, pointing forwards. From this tip, a tough fibrous cord called the <em>urachus</em> travels all the way up to your belly button as the median umbilical ligament. It's like a tiny anchor string! ⚓</p>
+            
+            <p>🟦 <strong>The Base (Posterior surface or Fundus):</strong> This is the triangular back wall of the bladder. In males, the seminal vesicles rest on the outside of this back wall, separated by the sperm tubes (vas deferens), with the rectum sitting just behind them. In females, the vagina sits directly between the back of the bladder and the rectum. 🚺🚹</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>🔽 <strong>The Inferolateral Surfaces:</strong> These are the two sloping sides at the bottom. They rest on the floor of the pelvis below, and face the protective retropubic fat pad and pubic bones in the front. 🛋️</p>
+            
+            <p>🔼 <strong>The Superior Surface:</strong> This is the triangular top roof of the bladder. In males, it is completely covered by a shiny sheet called the peritoneum, which then dips down onto the rectum backwards, creating a little pocket called the <em>rectovesical pouch</em>. In females, it is mostly covered by the peritoneum, which then folds backwards onto the uterus (around the level of the internal os) to form a pocket called the <em>vesicouterine pouch</em>. 🏕️</p>
+            
+            <p>🧣 <strong>The Bladder Neck:</strong> This is the lowest part where the urine exits. In a male, the neck blends right into the prostate gland. In a female, it rests directly on the tough pelvic tissue (pelvic fascia) that wraps around the upper part of the exit tube (urethra). To hold the neck safely in position, this fascia thickens into strong ropes: the <em>puboprostatic ligaments</em> in males, and the <em>pubovesical ligaments</em> in females! 🪢</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🎨 Bladder Interior</h3>
+            <p>Now that we understand the outside, let’s talk about the inside! When the bladder is empty, the soft inner lining (mucous membrane) folds up into little wrinkles called <strong>rugae</strong>. Think of it like a deflated balloon. As it fills with urine, these wrinkles stretch out and become smooth. 🎈</p>
+            
+            <p>However, there is one very special area inside the base of the bladder that is <em>always</em> completely smooth, no matter if the bladder is full or empty. This is called the <strong>Trigone</strong>! It is a triangular-shaped area. The two top corners of this triangle mark the exact spots where the two ureters enter the bladder (the ureteric orifices) to drop off urine. The bottom corner points directly to the exit hole (the internal urethral meatus). 📐</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🩸 Vasculature and Nerves of the Urinary Bladder</h3>
+            <p>Let's look at how the bladder stays alive and communicates with the brain!</p>
+            
+            <p>❤️ <strong>Arterial Supply:</strong> The bladder gets its fresh blood mainly from the superior and inferior vesical arteries (which branch off from the internal iliac artery).<br>
+            💙 <strong>Venous Drainage:</strong> The used blood gathers in a net of veins around the bladder to form a plexus that drains into the internal iliac vein.<br>
+            🟢 <strong>Lymph Drainage:</strong> The lymph vessels from the top and sides (superolateral aspects) of the bladder travel to the external iliac lymph nodes, while the ones from the base (fundus) and neck travel to the internal iliac lymph nodes. 🛡️</p>
+        </div>
+
+        <div class="reveal-text">
+            <p>⚡ <strong>Nerve Supply (Vesical Plexus):</strong> The wiring here is amazing! The bladder gets "fight or flight" (sympathetic) fibers from the lower chest (inferior thoracic) and upper back (lumbar) spinal cord levels, traveling to the vesical plexuses primarily through the hypogastric plexuses and nerves. It also gets "rest and digest" (parasympathetic) fibers from the lower tailbone area (sacral spinal cord levels S2–S4), carried by the pelvic splanchnic nerves and the inferior hypogastric plexus.</p>
+            
+            <p>Here is how the magic happens when you need to pee! The parasympathetic nerves (S2-S4) are the ones that send the motor input to the big bladder muscle (detrusor) to contract. At the exact same time, fibers from the same source send an inhibitory signal to tell the door (the internal sphincter) to relax so the urine can flow. This way, coordinated micturition (peeing) can occur! Conversely, the sympathetic efferent fibers do the exact opposite: they inhibit (relax) the detrusor muscle and stimulate the sphincter door to stay tightly closed. 🧠🚽</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🔬 Histology of the Urinary Bladder</h3>
+            <p>Finally, if we look at the bladder wall under a microscope, we see it consists of three layers to make it strong and stretchy:<br>
+            1️⃣ An outer <strong>adventitial layer</strong> of soft connective tissue (which in some regions possesses a serosal covering of peritoneum).<br>
+            2️⃣ A powerful middle smooth muscle coat. This coat is actually composed of a triple layer of trabeculated smooth muscle known as the <strong>detrusor muscle</strong>. Right down at the bladder neck, this detrusor gets thickened to form the <em>internal urethra sphincter</em> (the inner door that holds pee in).<br>
+            3️⃣ An inner <strong>mucosal layer</strong> which lines the interior of the bladder with special stretchy <em>transitional epithelium</em>! 🔬</p>
+        </div>
+
+        <!-- The Urethras -->
+
+        <div class="reveal-text">
+            <h2>🚪 THE URETHRAS: The Final Exit</h2>
+            <p>Okay, let’s now move on to the very last part of our plumbing system! Once the urine leaves the bladder, it needs a safe tube to carry it completely out of the body. This final tube is called the <strong>Urethra</strong>. Because male and female bodies are built differently, their urethras are quite different in size and shape! Let's explore them both. 🚽</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🚹 Anatomy of the Male Urethra</h3>
+            <p>The male urethra is quite a long journey! It is approximately 20 cm (about 8 inches) long. Because it's so long, scientists consider it in three distinct parts, almost like a road with three different neighborhoods:</p>
+            
+            <p><strong>1️⃣ Prostatic Urethra (3 cm):</strong> This first part travels right through the middle of the prostate gland. On its back wall, it has a little raised bump that runs lengthwise, called the <em>urethral crest</em>. On either side of this bump is a shallow valley (the <em>prostatic sinus</em>) which acts as a drainage point for 15 to 20 tiny little prostatic ducts! </p>
+            
+            <p>Right in the middle of the crest is a tiny, 5-millimeter dead-end tunnel called the <strong>prostatic utricle</strong>. It opens up on a tiny raised hill called the <em>verumontanum</em>. (Anatomy has some really magical-sounding names, doesn't it? ✨). Right next to this little utricle, the tubes that carry sperm (the ejaculatory ducts) also open up!</p>
+        </div>
+
+        <div class="reveal-text">
+            <p><strong>2️⃣ Membranous Urethra (2 cm):</strong> This is the shortest part! It passes straight through a strong muscular floor called the <em>urogenital diaphragm</em>. It is tightly surrounded by the external urethral sphincter (also known as the <em>sphincter urethrae</em>)—this is the muscle door you can control to hold your pee! 🚪</p>
+            
+            <p><strong>3️⃣ Penile Urethra (15 cm):</strong> This is the longest stretch! It traverses (travels all the way through) the spongy part of the penis called the <em>corpus spongiosum</em>, bringing the urine all the way to the outside hole, which we call the external urethral meatus. 🌊</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🩸 Vasculature of the Male Urethra</h3>
+            <p><strong>Arterial Supply:</strong> As this long tube passes through different parts of the body, it smartly borrows its blood supply from the local vessels in those areas! It gets blood from the vessels of the prostate, the sphincter urethra, and the corpus spongiosum. These specifically include branches of the inferior vesical artery, middle rectal artery, and internal pudendal artery. 🏎️</p>
+            
+            <p><strong>Innervation (Nerves):</strong> The mucous membrane lining of the long penile part receives a nerve branch from the <em>perineal nerve</em>. Meanwhile, the upper parts closer to the bladder (proximal parts) are wired to the inferior hypogastric plexus. This plexus gets "fight or flight" (sympathetic) signals from the sacral sympathetic trunk, and "rest and digest" (parasympathetic) signals from the pelvic splanchnic nerve (S2-S4). ⚡</p>
+            
+            <p><strong>Lymphatics:</strong> The waste fluids drain cleanly into the internal and external iliac lymph nodes. 🛡️</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🚺 Anatomy of the Female Urethra</h3>
+            <p>Next, we’ll look at the female urethra. Compared to the male's, it is much shorter! It is a narrow, membranous canal that is only about 4 cm (a little over 1.5 inches) long.</p>
+            
+            <p>It starts right at the internal urethra orifice (at the lower point of the smooth trigone in the bladder) and extends down to the external urethra orifice on the outside. Where does it live? It is placed safely behind the front hip bones (symphysis pubis) and is actually embedded securely right into the front (anterior) wall of the vagina! 🧱</p>
+            
+            <p>Its direction travels obliquely (on a slant) downward and forward. When it is resting and undilated, its diameter is only about 6 millimeters wide. Just like in males, it has to perforate (poke through) the tough fascia of the urogenital diaphragm muscle floor. Finally, its external opening sits directly in front of the vaginal opening and about 2.5 cm behind the clitoris. 📍</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🩸 Vasculature of the Female Urethra</h3>
+            <p><strong>Blood Supply:</strong> The upper part of the female urethra is supplied by the vagina arteries, while the lower end receives its blood contribution from the internal pudendal artery. <br>
+            <strong>Veins:</strong> The used blood drains neatly into the vesical plexus and the internal pudendal veins. 🌊</p>
+            
+            <p><strong>Lymphatics:</strong> The lymph vessels here pass mainly into the internal iliac lymph nodes, but a few of them reach out to the external iliac groups of nodes. 🛡️</p>
+            
+            <p><strong>Nerve Supply:</strong> The communication wires come from the inferior hypogastric plexus and the perineal branch of the pudendal nerve. ⚡</p>
+        </div>
+
+        <div class="reveal-text">
+            <h3>🔬 Histology of the Male and Female Urethra</h3>
+            <p>Let's take one last peek under the microscope! Whether male or female, the urethra tube is composed of a smooth inner lining called the <strong>mucous membrane</strong>. This is supported from the outside by a spongy <strong>sub-mucous tissue</strong>, which acts like glue to connect the urethra to the various body structures it passes through.</p>
+            
+            <p>What kind of skin cells make up that inner lining? Most of the mucous membrane is lined by the same stretchy <em>transitional epithelium</em> that is typical of the rest of the urinary tract. 🎈</p>
+            
+            <p>HOWEVER, there is an exception! Right at the very end near the outside—specifically at a small widened area called the navicular fossa (in males) and right at the external urethra orifice for both—the skin changes! Because it meets the outside world, the mucosa here is lined by a tougher, flatter skin called <em>non-keratinised stratified squamous epithelium</em>. Finally, to keep everything moist and flowing smoothly, the urethra mucosa is packed with numerous tiny little lubricating glands called the <strong>mucous urethra glands (of Littre)</strong>! 💧</p>
+        </div>
+
+        <!-- VIP Notice Continuous -->
+        <div class="reveal-text mt-16 text-center">
+            <p class="text-[28px] font-bold text-accent">Join our VIP if you're yet to, for more study materials and other bonuses (worth #115,000).</p>
+            <p class="mb-8">For more details click below 👇</p>
+            
+            <a href="https://tinyurl.com/2dbtvx2b" target="_blank" rel="noopener noreferrer" class="vip-btn inline-block bg-accent hover:bg-accentHover text-darkerbg font-bold text-2xl py-4 px-12 rounded-full transition-colors duration-300">
+                Click Here
+            </a>
+        </div>
+
+    </main>
+
+    <script>
+        // Scroll Progress Bar Logic
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById('progress-bar').style.width = scrolled + '%';
+        });
+
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15 // Triggers when 15% of the element is visible
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        // Select all text blocks to animate
+        document.querySelectorAll('.reveal-text').forEach((element) => {
+            observer.observe(element);
+        });
+        
+        // Ensure first few elements are visible on load if they are in viewport
+        setTimeout(() => {
+            document.querySelectorAll('.reveal-text').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if(rect.top < window.innerHeight) {
+                    el.classList.add('active');
+                }
+            });
+        }, 100);
+    </script>
+</body>
+  </html>
